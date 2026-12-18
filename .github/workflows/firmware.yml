@@ -1,0 +1,36 @@
+name: firmware
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  host-test:
+    # The firmware's detector, built for the PC against TFLite Micro, must
+    # reproduce the host int8 scores on the exported test vectors.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build TFLite Micro for the host
+        run: |
+          git clone https://github.com/tensorflow/tflite-micro.git ../tflite-micro
+          git -C ../tflite-micro checkout 0afb6241d6e1e08e2f09efc4db2ba9eda538794c
+          make -C ../tflite-micro -j4 -f tensorflow/lite/micro/tools/make/Makefile microlite
+      - name: Run host test
+        run: make -C firmware/host_test TFLM_DIR=$GITHUB_WORKSPACE/../tflite-micro run
+
+  build-esp32s3:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        mode: [selftest, capture, live]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build (${{ matrix.mode }})
+        uses: espressif/esp-idf-ci-action@v1
+        with:
+          esp_idf_version: v5.4
+          target: esp32s3
+          path: firmware
+          command: idf.py -DSDKCONFIG_DEFAULTS="sdkconfig.defaults;ci/sdkconfig.${{ matrix.mode }}" build

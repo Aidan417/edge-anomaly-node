@@ -1,0 +1,180 @@
+{
+  "threshold": 0.5767967104911804,
+  "vectors": [
+    {
+      "label": "normal",
+      "score": 0.35335007309913635,
+      "alarm": false
+    },
+    {
+      "label": "normal",
+      "score": 0.39473292231559753,
+      "alarm": false
+    },
+    {
+      "label": "normal",
+      "score": 0.45507678389549255,
+      "alarm": false
+    },
+    {
+      "label": "normal",
+      "score": 0.5708720088005066,
+      "alarm": false
+    },
+    {
+      "label": "normal",
+      "score": 0.4949628412723541,
+      "alarm": false
+    },
+    {
+      "label": "normal",
+      "score": 0.48340460658073425,
+      "alarm": false
+    },
+    {
+      "label": "normal",
+      "score": 0.5029093623161316,
+      "alarm": false
+    },
+    {
+      "label": "normal",
+      "score": 0.41173315048217773,
+      "alarm": false
+    },
+    {
+      "label": "inner_007",
+      "score": 0.9610954523086548,
+      "alarm": true
+    },
+    {
+      "label": "inner_007",
+      "score": 0.9516851305961609,
+      "alarm": true
+    },
+    {
+      "label": "inner_007",
+      "score": 0.969245195388794,
+      "alarm": true
+    },
+    {
+      "label": "inner_014",
+      "score": 0.9519039392471313,
+      "alarm": true
+    },
+    {
+      "label": "inner_014",
+      "score": 0.9056514501571655,
+      "alarm": true
+    },
+    {
+      "label": "inner_014",
+      "score": 0.9536896347999573,
+      "alarm": true
+    },
+    {
+      "label": "inner_021",
+      "score": 0.9665502905845642,
+      "alarm": true
+    },
+    {
+      "label": "inner_021",
+      "score": 0.9739659428596497,
+      "alarm": true
+    },
+    {
+      "label": "inner_021",
+      "score": 0.9583660960197449,
+      "alarm": true
+    },
+    {
+      "label": "ball_007",
+      "score": 0.9686827659606934,
+      "alarm": true
+    },
+    {
+      "label": "ball_007",
+      "score": 0.9284442067146301,
+      "alarm": true
+    },
+    {
+      "label": "ball_007",
+      "score": 0.9235661029815674,
+      "alarm": true
+    },
+    {
+      "label": "ball_014",
+      "score": 0.9284830093383789,
+      "alarm": true
+    },
+    {
+      "label": "ball_014",
+      "score": 0.9461699724197388,
+      "alarm": true
+    },
+    {
+      "label": "ball_014",
+      "score": 0.8238916397094727,
+      "alarm": true
+    },
+    {
+      "label": "ball_021",
+      "score": 0.9506255388259888,
+      "alarm": true
+    },
+    {
+      "label": "ball_021",
+      "score": 0.9986675977706909,
+      "alarm": true
+    },
+    {
+      "label": "ball_021",
+      "score": 0.8984134197235107,
+      "alarm": true
+    },
+    {
+      "label": "outer_007",
+      "score": 1.0012849569320679,
+      "alarm": true
+    },
+    {
+      "label": "outer_007",
+      "score": 1.0033749341964722,
+      "alarm": true
+    },
+    {
+      "label": "outer_007",
+      "score": 1.016042947769165,
+      "alarm": true
+    },
+    {
+      "label": "outer_014",
+      "score": 0.9159153699874878,
+      "alarm": true
+    },
+    {
+      "label": "outer_014",
+      "score": 0.8920890092849731,
+      "alarm": true
+    },
+    {
+      "label": "outer_014",
+      "score": 0.8626148700714111,
+      "alarm": true
+    },
+    {
+      "label": "outer_021",
+      "score": 0.9230123162269592,
+      "alarm": true
+    },
+    {
+      "label": "outer_021",
+      "score": 0.9554402828216553,
+      "alarm": true
+    },
+    {
+      "label": "outer_021",
+      "score": 0.8412808179855347,
+      "alarm": true
+    }
+  ]
+}

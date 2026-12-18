@@ -1,0 +1,51 @@
+menu "Edge Anomaly Node"
+
+    choice EAN_MODE
+        prompt "Firmware mode"
+        default EAN_MODE_SELFTEST
+        help
+            SELFTEST needs no sensor: it scores the exported CWRU test vectors,
+            checks them against the host results and benchmarks inference.
+            CAPTURE streams raw microphone samples to the PC for recording.
+            LIVE scores the microphone in real time and drives the alarm LED.
+
+        config EAN_MODE_SELFTEST
+            bool "Self-test and benchmark (no sensor)"
+        config EAN_MODE_CAPTURE
+            bool "Capture: stream microphone samples to the PC"
+        config EAN_MODE_LIVE
+            bool "Live: on-device anomaly detection"
+    endchoice
+
+    config EAN_CUSTOM_MODEL
+        bool "Use the model trained on your own recordings (models/custom)"
+        default n
+        help
+            Off: the CWRU bearing model in models/. On: the model written by
+            `python -m ml.custom` to models/custom/. Self-test vectors only
+            match the CWRU model.
+
+    config EAN_I2S_BCLK_GPIO
+        int "INMP441 SCK (bit clock) GPIO"
+        default 4
+    config EAN_I2S_WS_GPIO
+        int "INMP441 WS (word select) GPIO"
+        default 5
+    config EAN_I2S_DIN_GPIO
+        int "INMP441 SD (data) GPIO"
+        default 6
+
+    config EAN_LED_GPIO
+        int "Alarm LED GPIO"
+        default 2
+
+    config EAN_VOTE_HISTORY
+        int "Alarm: number of recent windows considered"
+        range 1 32
+        default 8
+    config EAN_VOTE_NEEDED
+        int "Alarm: anomalous windows needed among them"
+        range 1 32
+        default 5
+
+endmenu
