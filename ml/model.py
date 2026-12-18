@@ -1,6 +1,6 @@
 """A small 1-D convolutional autoencoder.
 
-Sized for a microcontroller: ~5k parameters, no batch-norm (so the
+Sized for a microcontroller: ~7k parameters (7 234), no batch-norm (so the
 quantised graph stays simple), ReLU only. The encoder compresses a
 256-sample window to a 32-value code; the decoder reconstructs it.
 Healthy windows reconstruct well; fault windows don't.
