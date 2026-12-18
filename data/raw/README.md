@@ -1,13 +1,19 @@
 # Raw data
 
-Download the four CWRU bearing recordings into this folder (they are not
-committed to git):
+Download the ten CWRU drive-end recordings (0 HP, ~1797 rpm) into this folder.
+They are not committed to git.
 
 ```
-curl -O https://engineering.case.edu/sites/default/files/97.mat    # healthy baseline
-curl -O https://engineering.case.edu/sites/default/files/105.mat   # inner-race fault
-curl -O https://engineering.case.edu/sites/default/files/118.mat   # ball fault
-curl -O https://engineering.case.edu/sites/default/files/130.mat   # outer-race fault
+for f in 97 105 169 209 118 185 222 130 197 234; do
+  curl -O https://engineering.case.edu/sites/default/files/$f.mat
+done
 ```
+
+| File | Condition |
+| --- | --- |
+| 97.mat | healthy baseline (recorded at 48 kHz) |
+| 105 / 169 / 209 | inner-race fault, 0.007 / 0.014 / 0.021 in |
+| 118 / 185 / 222 | ball fault, 0.007 / 0.014 / 0.021 in |
+| 130 / 197 / 234 | outer-race fault, 0.007 / 0.014 / 0.021 in |
 
 Source: Case Western Reserve University Bearing Data Center.
