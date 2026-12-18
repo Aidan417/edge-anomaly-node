@@ -1,5 +1,7 @@
 # Edge Anomaly Node
 
+[![tests](https://github.com/Aidan417/edge-anomaly-node/actions/workflows/tests.yml/badge.svg)](https://github.com/Aidan417/edge-anomaly-node/actions/workflows/tests.yml)
+
 A battery-powered vibration sensor node that decides **on the microcontroller** whether a bearing sounds healthy, using a 7k-parameter autoencoder quantised to int8 (25 KB). Trained only on healthy data, so it needs no labelled failures.
 
 **Status: phase 1 of 4 complete** (model, evaluation, TFLite int8 export). Firmware, networking and power measurement follow.
