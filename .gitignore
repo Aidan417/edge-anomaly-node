@@ -4,3 +4,11 @@ __pycache__/
 .pytest_cache/
 data/raw/*.mat
 models/*.keras
+# your own recordings (tools/record_serial.py)
+data/custom/
+# ESP-IDF build output
+firmware/build/
+firmware/sdkconfig
+firmware/sdkconfig.old
+firmware/managed_components/
+firmware/host_test/host_test
